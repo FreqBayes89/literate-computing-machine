@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Got it - Frequently Bayesian</title>
+    <meta name="robots" content="noindex, nofollow">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+    <link rel="icon" type="image/png" sizes="128x128" href="favicon-128.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png">
+    <link rel="apple-touch-icon" href="favicon-512.png">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --ink: #0e3a48;
+            --rust: #c8553d;
+            --cream: #faf7f0;
+            --text-light: #6b5d52;
+            --border: #e8dcd0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+            background: var(--cream);
+            color: var(--ink);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Sticky header */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: var(--cream);
+            border-bottom: 1px solid var(--border);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            z-index: 100;
+        }
+
+        nav a {
+            text-decoration: none;
+            border: none;
+            color: var(--ink);
+        }
+
+        nav a:hover {
+            background: none;
+            padding: 0;
+        }
+
+        nav svg {
+            width: 40px;
+            height: 40px;
+        }
+
+        /* Main content */
+        main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8rem 2rem 4rem;
+            text-align: center;
+        }
+
+        .thank-you-container {
+            max-width: 540px;
+        }
+
+        .checkmark {
+            width: 64px;
+            height: 64px;
+            background: var(--rust);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+        }
+
+        .checkmark svg {
+            width: 32px;
+            height: 32px;
+        }
+
+        h1 {
+            font-family: Georgia, Garamond, serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            color: var(--ink);
+        }
+
+        p {
+            font-size: 1.0625rem;
+            color: var(--text-light);
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 2rem;
+            background: var(--rust);
+            color: white;
+            padding: 0.75rem 2rem;
+            text-decoration: none;
+            border: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: all 0.2s;
+            border-radius: 2px;
+        }
+
+        .back-link:hover {
+            background: #a83218;
+            transform: translateY(-2px);
+            padding: 0.75rem 2rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+            font-size: 0.875rem;
+            border-top: 1px solid var(--border);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/" title="Back to home">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Frequently Bayesian">
+                <circle cx="100" cy="100" r="92" fill="var(--ink)"/>
+                <g transform="translate(100, 116)">
+                    <text x="-28" y="0" text-anchor="middle" font-family="Inter, 'Helvetica Neue', sans-serif" font-size="46" font-weight="500" fill="var(--cream)">f</text>
+                    <g transform="translate(0, -3)">
+                        <line x1="-19" y1="0" x2="19" y2="0" stroke="var(--cream)" stroke-width="1" stroke-linecap="round"/>
+                        <path d="M -18,0 C -12,0 -9,-1 -6,-9 C -3,-18 -1,-24 0,-24 C 1,-24 3,-18 6,-9 C 9,-1 12,0 18,0 Z" fill="var(--rust)"/>
+                    </g>
+                    <text x="28" y="0" text-anchor="middle" font-family="Inter, 'Helvetica Neue', sans-serif" font-size="46" font-weight="500" fill="var(--cream)">b</text>
+                </g>
+            </svg>
+        </a>
+    </nav>
+
+    <main>
+        <div class="thank-you-container">
+            <div class="checkmark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"/>
+                </svg>
+            </div>
+            <h1>Got it. I'll be in touch.</h1>
+            <p>Thanks for reaching out. I read every message personally and will get back to you as soon as I can.</p>
+            <p>In the meantime, feel free to <a href="https://www.linkedin.com/in/coreyabramson/" target="_blank" style="color: var(--rust); text-decoration: none; border-bottom: 1px solid var(--rust);">connect on LinkedIn</a>.</p>
+            <a href="/" class="back-link">One to beam up</a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Frequently Bayesian Consultancy. Eugene, OR.
+    </footer>
+
+</body>
+</html>

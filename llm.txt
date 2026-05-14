@@ -1,0 +1,38 @@
+# Frequently Bayesian Consultancy
+
+> Fractional CRO, analytics, and marketing strategy consultancy run by Corey Abramson. Works with ecommerce brands and agencies to fix funnels, clean up tracking, and run experiments that hold up in the real world. Based in Eugene, Oregon. Remote across North America and beyond.
+
+Single-operator practice. Every engagement is direct with Corey, a senior analyst with 10+ years in ecommerce analytics and CRO and $100M+ in revenue influenced. The name is a pun on the frequentist vs. Bayesian split in statistics. Most A/B testing tools default to frequentist methods, which is why so many "winning" tests don't replicate. The practice leans Bayesian: update on evidence, expect results to hold.
+
+## What's offered
+
+- [Analytics foundation](https://frequentlybayesian.net/): GA4 and GTM audit and implementation, dashboards in Looker Studio or Power BI, BigQuery pipeline setup, data quality validation
+- [Experimentation program](https://frequentlybayesian.net/): hypothesis design and prioritization, implementation QA, Bayesian statistical analysis, results documentation
+- [Funnel audit](https://frequentlybayesian.net/): full funnel flow analysis across segments, devices, and channels; drop-off identification; baseline establishment; prioritized testing roadmap tied to revenue impact
+
+## Tools
+
+- Analytics and BI: GA4, Google Tag Manager, BigQuery, Snowflake, Looker Studio, Power BI
+- A/B testing: Convert, Optimizely, Monetate
+- CDP and CRM: Amperity, HubSpot, Salesforce
+- CMS and commerce: WordPress, Shopify, Squarespace
+- Hands-on with HTML, CSS, JavaScript, SQL, and Python for implementation work
+
+## Engagement structure
+
+- Audit or single dashboard build: 2 to 4 weeks
+- Ongoing fractional analytics lead: 3 to 6 months, renewable
+- Project, retainer, or hourly all available
+- Both direct client and white-label agency work supported
+
+## Industries
+
+Past work spans international retail ecommerce, national healthcare, tech SaaS startups, and small local businesses. The methods don't change with industry; the metrics do. If a site generates data and tracks events that matter to the business, it's in scope.
+
+## Contact
+
+- [Frequently Bayesian](https://frequentlybayesian.net/): main site
+- [LinkedIn](https://www.linkedin.com/in/coreyabramson/): Corey Abramson
+- Email: corey@frequentlybayesian.net
+- Phone: 215 498 7501
+- Location: Eugene, Oregon

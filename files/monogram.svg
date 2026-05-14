@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Frequently Bayesian">
+  <title>Frequently Bayesian Monogram</title>
+  <desc>The letters f and b separated by a bell curve.</desc>
+  <circle cx="100" cy="100" r="92" fill="#0e3a48"/>
+  <g transform="translate(100, 116)">
+    <text x="-28" y="0" text-anchor="middle"
+          font-family="Inter, 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif"
+          font-size="46" font-weight="500"
+          fill="#faf7f0">f</text>
+    <g transform="translate(0, -3)">
+      <line x1="-19" y1="0" x2="19" y2="0"
+            stroke="#faf7f0" stroke-width="1" stroke-linecap="round"/>
+      <path d="M -18,0 C -12,0 -9,-1 -6,-9 C -3,-18 -1,-24 0,-24 C 1,-24 3,-18 6,-9 C 9,-1 12,0 18,0 Z"
+            fill="#c8553d"/>
+    </g>
+    <text x="28" y="0" text-anchor="middle"
+          font-family="Inter, 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif"
+          font-size="46" font-weight="500"
+          fill="#faf7f0">b</text>
+  </g>
+</svg>

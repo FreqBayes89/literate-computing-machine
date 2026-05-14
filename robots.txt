@@ -1,0 +1,46 @@
+# robots.txt for frequentlybayesian.net
+# Optimized for search engines, AI crawlers, and generative engines
+
+# Default rules for all bots
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+
+# Allow major search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Allow AI/Generative Engine crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bard
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Crawl delay for politeness
+User-agent: *
+Crawl-delay: 1
+
+# Sitemap reference
+Sitemap: https://frequentlybayesian.net/sitemap.xml
+
+# Additional context for crawlers
+# This website contains consulting information about analytics, CRO, and A/B testing.
+# All content is public and available for indexing.

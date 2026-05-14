@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corey Abramson | Fractional Analytics & CRO Lead for Enterprise E-Commerce</title>
+<meta name="description" content="Fractional analytics and CRO leadership for $50M–$500M+ e-commerce brands. GA4, Adobe Analytics, Bayesian testing, and revenue-first experimentation — without a 12-month agency retainer.">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Corey Abramson | Fractional Analytics & CRO Lead for Enterprise E-Commerce">
+<meta property="og:description" content="Senior fractional analyst for enterprise e-commerce brands. Trustworthy data, Bayesian experimentation, revenue-first decisions.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://frequentlybayesian.net/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Frequently Bayesian — Your dashboards say you're winning. Your P&L disagrees.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Corey Abramson | Fractional Analytics & CRO Lead">
+<meta name="twitter:description" content="Senior fractional analyst for enterprise e-commerce brands.">
+<meta name="twitter:image" content="https://frequentlybayesian.net/og-image.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e1116'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='20' font-weight='700' text-anchor='middle' fill='%23c4452d'%3EfB%3C/text%3E%3C/svg%3E">
+<!-- TODO: replace SVG favicon with branded /favicon.ico and produce a real /og-image.png at 1200x630 with the headline overlay -->
+<style>
+  :root {
+    --ink:#0e1116;
+    --ink-soft:#2b333f;
+    --paper:#fafaf7;
+    --rule:#e6e3da;
+    --accent:#c4452d;
+    --accent-soft:#f4ddd5;
+    --muted:#5b6471;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.55;
+    font-size:17px;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  /* NAV */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(250,250,247,.95);
+    backdrop-filter:saturate(140%) blur(6px);
+    border-bottom:1px solid var(--rule);
+  }
+  header.site .bar{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px 0;
+  }
+  header.site .brand{font-weight:700;letter-spacing:.2px}
+  header.site nav a{
+    color:var(--ink-soft);
+    margin-left:22px;
+    font-size:15px;
+  }
+  header.site nav a.cta{
+    background:var(--ink);color:#fff;
+    padding:9px 16px;border-radius:6px;
+  }
+  header.site nav a.cta:hover{background:var(--accent);text-decoration:none}
+  /* HERO */
+  .hero{padding:84px 0 56px}
+  .eyebrow{
+    text-transform:uppercase;letter-spacing:.14em;
+    font-size:13px;color:var(--accent);font-weight:600;margin-bottom:14px;
+  }
+  .hero h1{
+    font-size:54px;line-height:1.05;margin:0 0 18px;
+    font-weight:800;letter-spacing:-.02em;
+  }
+  .hero p.lead{
+    font-size:21px;color:var(--ink-soft);max-width:760px;margin:0 0 28px;
+  }
+  .btn{
+    display:inline-block;background:var(--accent);color:#fff;
+    padding:14px 22px;border-radius:6px;font-weight:600;
+    border:0;cursor:pointer;font-size:16px;
+  }
+  .btn.secondary{background:transparent;color:var(--ink);border:1px solid var(--ink);margin-left:10px}
+  .btn:hover{filter:brightness(1.05);text-decoration:none}
+  /* STATS */
+  .stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+    border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+    padding:28px 0;margin-top:42px;
+  }
+  .stats .num{font-size:34px;font-weight:800;letter-spacing:-.01em}
+  .stats .lbl{color:var(--muted);font-size:14px;margin-top:4px}
+  /* LOGO BAR */
+  .logos{padding:48px 0;text-align:center}
+  .logos h3{
+    font-size:13px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--muted);margin:0 0 22px;font-weight:600;
+  }
+  .logo-row{
+    display:flex;flex-wrap:wrap;justify-content:center;
+    align-items:center;gap:36px;
+  }
+  .logo-row .logo{
+    color:var(--ink-soft);font-weight:700;opacity:.7;
+    font-size:18px;letter-spacing:.02em;
+  }
+  /* SECTIONS */
+  section{padding:72px 0;border-top:1px solid var(--rule)}
+  section h2{
+    font-size:36px;letter-spacing:-.01em;margin:0 0 8px;font-weight:800;
+  }
+  section .sub{color:var(--muted);margin:0 0 36px;max-width:680px}
+  /* WHAT YOU GET */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .card{
+    background:#fff;border:1px solid var(--rule);border-radius:10px;
+    padding:24px;
+  }
+  .card .step{
+    color:var(--accent);font-weight:700;font-size:13px;
+    letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px;
+  }
+  .card h4{margin:0 0 8px;font-size:18px}
+  .card p{margin:0;color:var(--ink-soft);font-size:15px}
+  /* HOW I WORK */
+  .pillar{
+    border-left:3px solid var(--accent);
+    padding:6px 0 6px 22px;margin-bottom:34px;
+  }
+  .pillar h3{margin:0 0 6px;font-size:22px}
+  .pillar p{margin:0 0 12px;color:var(--ink-soft)}
+  .pillar ul{margin:6px 0 0 18px;padding:0}
+  .pillar li{margin:4px 0}
+  /* CASE STUDIES */
+  .cases{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .case{
+    background:#fff;border:1px solid var(--rule);border-radius:10px;
+    padding:24px;display:flex;flex-direction:column;
+  }
+  .case .tag{
+    font-size:12px;text-transform:uppercase;letter-spacing:.12em;
+    color:var(--accent);font-weight:700;margin-bottom:10px;
+  }
+  .case h4{margin:0 0 10px;font-size:18px}
+  .case p{margin:0 0 14px;font-size:15px;color:var(--ink-soft)}
+  .case .metric{
+    margin-top:auto;border-top:1px solid var(--rule);padding-top:14px;
+    font-size:22px;font-weight:800;color:var(--ink);
+  }
+  .case .metric span{display:block;font-size:12px;color:var(--muted);font-weight:500;text-transform:uppercase;letter-spacing:.1em;margin-top:2px}
+  /* TESTIMONIALS */
+  .quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+  blockquote{
+    margin:0;background:#fff;border:1px solid var(--rule);
+    border-radius:10px;padding:24px;font-size:17px;color:var(--ink-soft);
+  }
+  blockquote .who{
+    margin-top:16px;font-size:14px;color:var(--ink);font-weight:600;
+  }
+  blockquote .who span{display:block;color:var(--muted);font-weight:400;font-size:13px;margin-top:2px}
+  /* ABOUT */
+  .about{display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:start}
+  .about .photo{
+    width:200px;height:200px;border-radius:50%;
+    background:url('corey-headshot.png') center/cover;
+    background-color:var(--accent-soft);
+  }
+  .about h3{margin:0 0 10px;font-size:24px}
+  .about p{margin:0 0 12px;color:var(--ink-soft)}
+  /* TOOLS */
+  .tool-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .tool{
+    border:1px solid var(--rule);background:#fff;border-radius:8px;
+    padding:12px 14px;font-size:14px;color:var(--ink-soft);
+  }
+  .tool b{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:4px;font-weight:700}
+  /* FAQ */
+  details{
+    border-bottom:1px solid var(--rule);padding:18px 0;
+  }
+  details summary{
+    cursor:pointer;font-weight:600;font-size:17px;
+    list-style:none;display:flex;justify-content:space-between;
+  }
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";color:var(--accent);font-size:22px;line-height:1}
+  details[open] summary::after{content:"−"}
+  details p{margin:12px 0 0;color:var(--ink-soft)}
+  /* CONTACT */
+  .contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:36px}
+  form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  form label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px;color:var(--ink-soft)}
+  form input,form select,form textarea{
+    width:100%;padding:11px 12px;border:1px solid var(--rule);
+    border-radius:6px;font-size:15px;font-family:inherit;background:#fff;
+  }
+  form textarea{min-height:110px;resize:vertical}
+  .booking{
+    background:#fff;border:1px solid var(--rule);border-radius:10px;
+    padding:24px;
+  }
+  .booking h4{margin:0 0 10px}
+  .booking p{margin:0 0 16px;color:var(--ink-soft)}
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--rule);padding:32px 0 48px;
+    color:var(--muted);font-size:14px;
+  }
+  footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+  footer a{color:var(--ink-soft)}
+  /* LEAD MAGNET */
+  .magnet{
+    margin-top:40px;background:var(--ink);color:#fff;
+    border-radius:12px;padding:32px;
+    display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center;
+  }
+  .magnet h3{margin:0 0 8px;font-size:22px;font-weight:700;letter-spacing:-.01em}
+  .magnet p{margin:0 0 4px;color:#c9cfd8;font-size:15px}
+  .magnet .magnet-form{display:flex;gap:8px;margin-top:16px}
+  .magnet .magnet-form input{
+    flex:1;padding:12px 14px;border-radius:6px;border:0;
+    font-size:15px;font-family:inherit;background:#fff;color:var(--ink);
+  }
+  .magnet .magnet-form button{
+    background:var(--accent);color:#fff;border:0;
+    padding:0 20px;border-radius:6px;font-weight:600;cursor:pointer;font-size:15px;
+  }
+  .magnet .magnet-form button:hover{filter:brightness(1.1)}
+  .magnet .preview{
+    background:#1c2230;border:1px solid #2b333f;border-radius:8px;
+    padding:18px;font-size:13px;line-height:1.6;color:#d6dae2;
+  }
+  .magnet .preview b{color:#fff;display:block;margin-bottom:6px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+  /* TWO-COL FIT */
+  .fit{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+  .fit-col{
+    background:#fff;border:1px solid var(--rule);border-radius:10px;padding:24px;
+  }
+  .fit-col h4{margin:0 0 14px;font-size:17px;display:flex;align-items:center;gap:8px}
+  .fit-col h4::before{
+    content:"";width:8px;height:8px;border-radius:50%;
+  }
+  .fit-col.yes h4::before{background:#2f7d3a}
+  .fit-col.no h4::before{background:var(--accent)}
+  .fit-col ul{margin:0;padding:0;list-style:none}
+  .fit-col li{padding:10px 0;border-top:1px solid var(--rule);color:var(--ink-soft);font-size:15px}
+  .fit-col li:first-child{border-top:0;padding-top:0}
+  /* PACKAGES */
+  .pkgs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .pkg{
+    background:#fff;border:1px solid var(--rule);border-radius:10px;
+    padding:28px;display:flex;flex-direction:column;position:relative;
+  }
+  .pkg.featured{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+  .pkg .pkg-tag{
+    position:absolute;top:-11px;left:24px;background:var(--ink);color:#fff;
+    font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+    padding:4px 10px;border-radius:4px;font-weight:700;
+  }
+  .pkg .pkg-name{
+    font-size:13px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:8px;
+  }
+  .pkg h3{margin:0 0 12px;font-size:22px;letter-spacing:-.01em}
+  .pkg .pkg-price{
+    font-size:24px;font-weight:800;letter-spacing:-.01em;margin:4px 0 4px;
+  }
+  .pkg .pkg-price small{font-size:13px;color:var(--muted);font-weight:500;letter-spacing:0}
+  .pkg .pkg-dur{font-size:13px;color:var(--muted);margin-bottom:18px}
+  .pkg ul{margin:0 0 22px;padding:0 0 0 18px;color:var(--ink-soft);font-size:15px}
+  .pkg ul li{margin:6px 0}
+  .pkg .pkg-cta{
+    margin-top:auto;text-align:center;display:block;
+    background:transparent;border:1px solid var(--ink);color:var(--ink);
+    padding:10px 16px;border-radius:6px;font-weight:600;font-size:14px;
+  }
+  .pkg.featured .pkg-cta{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .pkg .pkg-cta:hover{text-decoration:none;background:var(--accent);border-color:var(--accent);color:#fff}
+  /* COMPARISON TABLE */
+  .compare{
+    background:#fff;border:1px solid var(--rule);border-radius:10px;
+    overflow:hidden;
+  }
+  .compare table{width:100%;border-collapse:collapse;font-size:15px}
+  .compare th, .compare td{
+    padding:14px 18px;text-align:left;border-bottom:1px solid var(--rule);
+    vertical-align:top;
+  }
+  .compare th{
+    background:var(--paper);font-size:13px;text-transform:uppercase;
+    letter-spacing:.08em;color:var(--muted);font-weight:700;
+  }
+  .compare th:first-child{width:30%;color:var(--ink)}
+  .compare tr:last-child td{border-bottom:0}
+  .compare td.this{background:#fdf6f3;font-weight:600;color:var(--ink)}
+  .compare th.this{background:var(--accent-soft);color:var(--ink)}
+  /* WRITING / TALKS */
+  .writing{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .write-item{
+    background:#fff;border:1px solid var(--rule);border-radius:10px;
+    padding:22px;display:block;color:var(--ink);
+  }
+  .write-item:hover{border-color:var(--ink);text-decoration:none}
+  .write-item .kind{
+    font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;
+  }
+  .write-item h4{margin:0 0 8px;font-size:17px;line-height:1.35}
+  .write-item p{margin:0 0 12px;font-size:14px;color:var(--ink-soft)}
+  .write-item .meta{font-size:13px;color:var(--muted)}
+  .write-item .meta span{margin-right:14px}
+  /* PROCUREMENT */
+  .procure{
+    background:#fff;border:1px solid var(--rule);border-radius:10px;
+    padding:32px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;
+  }
+  .procure .pi h4{margin:0 0 6px;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+  .procure .pi p{margin:0;color:var(--ink-soft);font-size:14px;line-height:1.5}
+  /* DELIVERABLES */
+  .deliv{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .deliv-item{
+    background:#fff;border:1px solid var(--rule);border-radius:10px;
+    padding:22px;
+  }
+  .deliv-item .mock{
+    height:140px;border-radius:6px;background:var(--paper);
+    border:1px solid var(--rule);margin-bottom:14px;position:relative;overflow:hidden;
+  }
+  .deliv-item h4{margin:0 0 4px;font-size:16px}
+  .deliv-item p{margin:0;font-size:14px;color:var(--ink-soft)}
+  /* mock visualizations - dashboard */
+  .mock-dash{padding:14px;display:flex;flex-direction:column;gap:6px}
+  .mock-dash .row1{display:flex;gap:6px}
+  .mock-dash .stat{flex:1;background:#fff;border:1px solid var(--rule);border-radius:3px;height:24px}
+  .mock-dash .chart{flex:1;background:linear-gradient(180deg,#fff,#fff 60%,var(--accent-soft) 60%,var(--accent-soft));border:1px solid var(--rule);border-radius:3px;position:relative}
+  .mock-dash .chart::after{
+    content:"";position:absolute;left:8%;right:8%;top:30%;height:2px;
+    background:var(--accent);
+    box-shadow:0 14px 0 -1px var(--accent), 0 8px 0 -1px var(--accent);
+  }
+  /* mock - roadmap */
+  .mock-road{padding:14px;display:flex;flex-direction:column;gap:6px;justify-content:center}
+  .mock-road .bar{height:8px;border-radius:2px;background:var(--rule);position:relative}
+  .mock-road .bar::after{content:"";position:absolute;left:0;top:0;bottom:0;background:var(--accent);border-radius:2px}
+  .mock-road .bar.b1::after{width:78%}
+  .mock-road .bar.b2::after{width:62%;background:var(--ink)}
+  .mock-road .bar.b3::after{width:48%}
+  .mock-road .bar.b4::after{width:35%;background:var(--ink)}
+  .mock-road .bar.b5::after{width:22%}
+  /* mock - postmortem */
+  .mock-pm{padding:14px;display:flex;flex-direction:column;gap:5px}
+  .mock-pm .line{height:5px;border-radius:1px;background:var(--rule)}
+  .mock-pm .line.short{width:60%}
+  .mock-pm .line.mid{width:82%}
+  .mock-pm .line.head{height:9px;background:var(--ink);width:50%;margin-bottom:4px}
+  .mock-pm .verdict{
+    margin-top:6px;font-size:11px;font-weight:700;
+    color:var(--accent);letter-spacing:.1em;text-transform:uppercase;
+  }
+  /* CALLOUT (about / brand name) */
+  .callout{
+    margin-top:24px;padding:18px 22px;border-left:3px solid var(--accent);
+    background:var(--accent-soft);border-radius:0 8px 8px 0;
+    font-size:15px;color:var(--ink-soft);
+  }
+  .callout b{color:var(--ink)}
+  /* NEWSLETTER */
+  .newsletter{
+    background:var(--ink);color:#fff;padding:36px;border-radius:12px;
+    display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;
+  }
+  .newsletter h3{margin:0 0 6px;font-size:22px;font-weight:700}
+  .newsletter p{margin:0;color:#c9cfd8;font-size:15px}
+  .newsletter form{display:flex;gap:8px}
+  .newsletter input{
+    flex:1;padding:12px 14px;border-radius:6px;border:0;
+    font-size:15px;font-family:inherit;background:#fff;color:var(--ink);
+  }
+  .newsletter button{
+    background:var(--accent);color:#fff;border:0;
+    padding:0 20px;border-radius:6px;font-weight:600;cursor:pointer;font-size:15px;
+  }
+  /* FOOTER COLUMNS */
+  footer .cols{
+    display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px;
+    margin-bottom:28px;
+  }
+  footer .cols h5{
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--ink);margin:0 0 12px;font-weight:700;
+  }
+  footer .cols ul{list-style:none;padding:0;margin:0}
+  footer .cols li{margin:6px 0;font-size:14px}
+  footer .cols a{color:var(--ink-soft)}
+  footer .cols .brand-blurb{font-size:14px;color:var(--ink-soft);max-width:320px;margin-top:6px}
+  footer .legal{
+    border-top:1px solid var(--rule);padding-top:20px;
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;
+    font-size:13px;
+  }
+  /* RESPONSIVE */
+  @media (max-width: 820px){
+    .hero h1{font-size:38px}
+    .stats,.grid-3,.cases,.quotes,.contact-grid,.tool-grid,
+    .magnet,.fit,.pkgs,.writing,.procure,.deliv,.newsletter{grid-template-columns:1fr}
+    .about{grid-template-columns:1fr;text-align:left}
+    .about .photo{margin:0 0 12px}
+    form .row{grid-template-columns:1fr}
+    header.site nav a{margin-left:14px;font-size:14px}
+    .compare{overflow-x:auto}
+    .compare table{min-width:600px}
+    footer .cols{grid-template-columns:1fr 1fr}
+    .magnet .magnet-form,.newsletter form{flex-direction:column}
+  }
+</style>
+</head>
+<body>
+
+<!-- ========== NAV ========== -->
+<header class="site">
+  <div class="wrap bar">
+    <a href="#top" class="brand">Frequently Bayesian</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#results">Results</a>
+      <a href="#writing">Writing</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="cta">Book a call</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<a id="top"></a>
+<section class="hero" style="border-top:0;padding-top:64px">
+  <div class="wrap">
+    <div class="eyebrow">Fractional Analytics & CRO Leadership</div>
+    <h1>Your dashboards say you're winning.<br>Your P&amp;L disagrees.</h1>
+    <p class="lead">
+      I'm the senior analyst enterprise e-commerce brands hire when their tracking can't be trusted, their testing program has plateaued, or their agency reports look great while revenue stays flat — without a 12-month retainer.
+    </p>
+    <a href="#contact" class="btn">Book a 30-minute intro</a>
+    <a href="#results" class="btn secondary">See results</a>
+
+    <div class="stats">
+      <div><div class="num">10+ yrs</div><div class="lbl">In analytics & CRO leadership</div></div>
+      <div><div class="num">$100M+</div><div class="lbl">In revenue influenced across DTC brands</div></div>
+      <div><div class="num">200+</div><div class="lbl">Experiments designed, analyzed & post-mortemed</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== LOGO BAR ========== -->
+<section class="logos" style="border-top:0;padding-top:8px">
+  <div class="wrap">
+    <h3>Selected brands & engagements</h3>
+    <div class="logo-row">
+      <!-- TODO: Replace text with <img> tags of real client/employer logos when permission allows.
+                 Otherwise keep anonymized descriptors below. -->
+      <div class="logo">[Client Logo 1]</div>
+      <div class="logo">[Client Logo 2]</div>
+      <div class="logo">[Client Logo 3]</div>
+      <div class="logo">[Client Logo 4]</div>
+      <div class="logo">[Client Logo 5]</div>
+    </div>
+    <p style="color:var(--muted);font-size:13px;margin-top:18px">
+      Including a publicly-traded outdoor apparel brand ($300M+ DTC), a national footwear retailer, and a Shopify Plus skincare brand.
+    </p>
+  </div>
+</section>
+
+<!-- ========== LEAD MAGNET ========== -->
+<section style="padding:24px 0 0;border-top:0">
+  <div class="wrap">
+    <div class="magnet">
+      <div>
+        <div class="eyebrow" style="color:var(--accent);margin-bottom:10px">Free · 14-page PDF</div>
+        <h3>The GA4 Trust Audit: 23 questions before you trust another dashboard</h3>
+        <p>The same checklist I run on every new engagement. Catches the tracking gaps quietly inflating your "drop-off" and hiding the real conversion drivers.</p>
+        <form class="magnet-form" action="https://frequentlybayesian.net/subscribe" method="POST">
+          <input type="email" name="email" placeholder="Work email" required>
+          <button type="submit">Send it over</button>
+        </form>
+        <p style="font-size:12px;color:#7a8290;margin-top:10px">No pitch. Unsubscribe anytime. I write maybe twice a month.</p>
+      </div>
+      <div class="preview">
+        <b>Inside the checklist</b>
+        ☐ Server-side tagging coverage on revenue events<br>
+        ☐ Consent-mode behavior in EU traffic<br>
+        ☐ GA4 thresholding flags on small-segment reports<br>
+        ☐ Refund & cancellation reconciliation to Shopify / OMS<br>
+        ☐ Cross-domain & subdomain identity stitching<br>
+        ☐ 18 more →
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== WHO THIS IS FOR ========== -->
+<section>
+  <div class="wrap">
+    <h2>Who this is for</h2>
+    <p class="sub">A clear filter saves both of us a call.</p>
+    <div class="fit">
+      <div class="fit-col yes">
+        <h4>Good fit</h4>
+        <ul>
+          <li>$50M–$500M+ DTC e-commerce brands, mostly North America and Europe.</li>
+          <li>You have a GA4 / Adobe Analytics implementation that no one fully trusts.</li>
+          <li>Your testing program has stalled, plateaued, or is producing "winners" that don't show up in revenue.</li>
+          <li>You need senior analytics judgment, not another contractor running queries.</li>
+          <li>Agencies hiring a white-labeled fractional analytics lead behind their CRO program.</li>
+        </ul>
+      </div>
+      <div class="fit-col no">
+        <h4>Not a fit</h4>
+        <ul>
+          <li>Under ~$20M DTC. You usually need a contractor or a single audit, not a fractional lead. I'll point you to one.</li>
+          <li>Looking for someone to run paid media, SEO, or lifecycle email. I work alongside those teams, not as them.</li>
+          <li>Need a head of analytics on payroll Monday. Hire FTE; I'll happily help you write the spec.</li>
+          <li>Want a "growth hacking" partner who'll ship 20 untested ideas a month. I'm the opposite of that.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== WHAT YOU GET (moved up — outcomes first) ========== -->
+<section id="results">
+  <div class="wrap">
+    <h2>What you get</h2>
+    <p class="sub">Outcomes graded on revenue per visitor — not dashboard vanity.</p>
+    <div class="grid-3">
+      <div class="card"><div class="step">01 Funnel Clarity</div><h4>Know exactly where revenue is leaking</h4><p>You'll know where your funnel is leaking, how much it's costing you, and what to fix first — by segment, channel, and device.</p></div>
+      <div class="card"><div class="step">02 Trustworthy Data</div><h4>A tracking layer you can defend in a board meeting</h4><p>Your GA4, Adobe Analytics, and dashboards get audited and cleaned before a single test runs. No more second-guessing the numbers.</p></div>
+      <div class="card"><div class="step">03 Tests That Hold Up</div><h4>Bayesian rigor — results that stick post-launch</h4><p>Every experiment is properly powered, QA'd, and analyzed. Winners are real winners, not p-hacked artifacts.</p></div>
+      <div class="card"><div class="step">04 Revenue-First Thinking</div><h4>CR up, AOV down isn't a win</h4><p>Every recommendation is graded on revenue per visitor. Your margins are part of the equation.</p></div>
+      <div class="card"><div class="step">05 Senior Access</div><h4>One senior analyst — no junior handoffs</h4><p>Strategic direction and hands-on execution from the same person. No account managers, no rotating staff.</p></div>
+      <div class="card"><div class="step">06 Work That Sticks</div><h4>Documentation that outlasts the engagement</h4><p>Dashboards your team will actually check. Tests they can run on their own. Playbooks they can hand to the next hire.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CASE STUDIES ========== -->
+<section>
+  <div class="wrap">
+    <h2>Case studies</h2>
+    <p class="sub">Anonymized where required by NDA. Happy to walk through specifics on a call.</p>
+    <div class="cases">
+      <!-- TODO: Replace placeholders with real engagement details. Keep each to ~3 sentences. -->
+      <div class="case">
+        <div class="tag">Outdoor apparel · $300M DTC</div>
+        <h4>Fixed a GA4 migration that under-reported revenue by 18%</h4>
+        <p>Tracking gaps were inflating "drop-off" in checkout and hiding the real conversion driver. Rebuilt server-side tagging, reconciled to Shopify, and restored finance's trust in the dashboards.</p>
+        <div class="metric">+$2.1M<span>recovered attributed revenue / yr</span></div>
+      </div>
+      <div class="case">
+        <div class="tag">Footwear · multi-brand retailer</div>
+        <h4>Restarted a stalled testing program with Bayesian rigor</h4>
+        <p>Previous "wins" weren't replicating in revenue. Rebuilt the prioritization model, retired three placebo tests, and shipped a PDP redesign that held up for 9 months.</p>
+        <div class="metric">+6.4%<span>RPV on PDP, sustained</span></div>
+      </div>
+      <div class="case">
+        <div class="tag">Beauty · Shopify Plus</div>
+        <h4>Built a unified analytics + CDP foundation</h4>
+        <p>Stitched GA4, Klaviyo, and Amperity into a single source of truth. Marketing finally agreed with finance on what a "new customer" was — and acquisition spend got reallocated accordingly.</p>
+        <div class="metric">−22%<span>blended CAC in 90 days</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== COMPARISON ========== -->
+<section>
+  <div class="wrap">
+    <h2>Fractional vs. the alternatives</h2>
+    <p class="sub">Most of my conversations start because one of these isn't working. Here's the honest comparison.</p>
+    <div class="compare">
+      <table>
+        <thead>
+          <tr>
+            <th>What you get</th>
+            <th>Status quo agency</th>
+            <th>FTE Director of Analytics</th>
+            <th class="this">Fractional lead (me)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Senior judgment on every deliverable</td>
+            <td>Account manager filter; juniors do the work</td>
+            <td>Yes, once they're hired and ramped</td>
+            <td class="this">Yes, from week one</td>
+          </tr>
+          <tr>
+            <td>Time to first useful output</td>
+            <td>30–90 days</td>
+            <td>4–6 months including hiring + onboarding</td>
+            <td class="this">~30 days</td>
+          </tr>
+          <tr>
+            <td>Loaded annual cost</td>
+            <td>$240K–$600K+ retainer</td>
+            <td>$220K–$320K + benefits + equity</td>
+            <td class="this">$60K–$180K, capped &amp; cancellable</td>
+          </tr>
+          <tr>
+            <td>Ends cleanly when systems are built</td>
+            <td>Rarely; renewal incentives misalign</td>
+            <td>No, role becomes permanent</td>
+            <td class="this">Yes; I work myself out of the engagement</td>
+          </tr>
+          <tr>
+            <td>Bayesian experimentation expertise</td>
+            <td>Variable; usually frequentist defaults</td>
+            <td>Hire-dependent</td>
+            <td class="this">It's the entire premise</td>
+          </tr>
+          <tr>
+            <td>Plays well with existing agency / team</td>
+            <td>Often replaces them</td>
+            <td>Often replaces vendors</td>
+            <td class="this">Designed to; can run white-label</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:18px;color:var(--muted);font-size:14px">Cost ranges reflect typical 2024–2025 market rates for senior analytics roles in the US. Your mileage will vary.</p>
+  </div>
+</section>
+
+<!-- ========== TESTIMONIALS ========== -->
+<section>
+  <div class="wrap">
+    <h2>What clients say</h2>
+    <p class="sub">A few of the people I've worked with.</p>
+    <div class="quotes">
+      <!-- TODO: Replace with real testimonials + permissions. -->
+      <blockquote>
+        "Corey is the rare analyst who can sit with a CFO, an engineer, and a marketing director in the same meeting and have all three leave with the same understanding of the data."
+        <div class="who">[First Last]<span>VP, Digital · [Company]</span></div>
+      </blockquote>
+      <blockquote>
+        "We'd been running 'A/B tests' for years. Corey was the first person to show us what a test that actually answers a business question looks like."
+        <div class="who">[First Last]<span>Head of E-Commerce · [Company]</span></div>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SAMPLE DELIVERABLES ========== -->
+<section>
+  <div class="wrap">
+    <h2>What you'll actually receive</h2>
+    <p class="sub">Redacted samples from real engagements. Full versions walked through on intro calls.</p>
+    <div class="deliv">
+      <div class="deliv-item">
+        <div class="mock mock-dash">
+          <div class="row1"><div class="stat"></div><div class="stat"></div><div class="stat"></div></div>
+          <div class="chart"></div>
+        </div>
+        <h4>Executive analytics dashboard</h4>
+        <p>RPV, AOV, CR by segment and channel — built once, on a schema your team can extend.</p>
+      </div>
+      <div class="deliv-item">
+        <div class="mock mock-road">
+          <div class="bar b1"></div>
+          <div class="bar b2"></div>
+          <div class="bar b3"></div>
+          <div class="bar b4"></div>
+          <div class="bar b5"></div>
+        </div>
+        <h4>Prioritized testing roadmap</h4>
+        <p>Hypothesis × estimated revenue impact × confidence × effort. Scored, not vibes-based.</p>
+      </div>
+      <div class="deliv-item">
+        <div class="mock mock-pm">
+          <div class="line head"></div>
+          <div class="line"></div>
+          <div class="line mid"></div>
+          <div class="line short"></div>
+          <div class="line"></div>
+          <div class="verdict">verdict: inconclusive</div>
+        </div>
+        <h4>Honest test post-mortems</h4>
+        <p>Including the inconclusive ones. The point is what you learned, not what you can announce on Slack.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PACKAGES ========== -->
+<section id="services">
+  <div class="wrap">
+    <h2>Engagement options</h2>
+    <p class="sub">Three productized starting points. Most clients begin with the audit and continue from there.</p>
+    <div class="pkgs">
+      <div class="pkg">
+        <div class="pkg-name">01 · Audit</div>
+        <h3>Tracking & Data Trust Audit</h3>
+        <div class="pkg-price">$15K <small>fixed fee</small></div>
+        <div class="pkg-dur">4 weeks · single deliverable</div>
+        <ul>
+          <li>End-to-end GA4 / Adobe Analytics / GTM review</li>
+          <li>Server-side tagging & consent posture check</li>
+          <li>Reconciliation against Shopify / OMS / finance</li>
+          <li>Written remediation plan, prioritized by revenue impact</li>
+          <li>1-hour walkthrough with your team</li>
+        </ul>
+        <a class="pkg-cta" href="#contact">Scope an audit</a>
+      </div>
+      <div class="pkg featured">
+        <div class="pkg-tag">Most common</div>
+        <div class="pkg-name">02 · Retainer</div>
+        <h3>Fractional Analytics Lead</h3>
+        <div class="pkg-price">From $12K <small>/ month</small></div>
+        <div class="pkg-dur">3–6 months · renewable</div>
+        <ul>
+          <li>Includes everything in the Audit, in week one</li>
+          <li>Owns the testing roadmap and Bayesian analysis</li>
+          <li>Embedded in your standups; reports to your VP / C-suite</li>
+          <li>Coaches your internal analyst(s) toward independence</li>
+          <li>Vendor &amp; agency oversight on your behalf</li>
+        </ul>
+        <a class="pkg-cta" href="#contact">Start the conversation</a>
+      </div>
+      <div class="pkg">
+        <div class="pkg-name">03 · Project</div>
+        <h3>Testing Program Rescue</h3>
+        <div class="pkg-price">$45K <small>fixed scope</small></div>
+        <div class="pkg-dur">8 weeks · defined outcomes</div>
+        <ul>
+          <li>Diagnose why current tests aren't replicating in revenue</li>
+          <li>Rebuild the prioritization model & power calculations</li>
+          <li>Migrate analysis to Bayesian where appropriate</li>
+          <li>Ship 2–3 properly-designed tests during the engagement</li>
+          <li>Hand off a runbook your team can execute</li>
+        </ul>
+        <a class="pkg-cta" href="#contact">Discuss a rescue</a>
+      </div>
+    </div>
+    <p style="margin-top:24px;color:var(--muted);font-size:14px">Custom scopes available — multi-region rollouts, M&amp;A integrations, expert-witness engagements. Mention it on the call.</p>
+  </div>
+</section>
+
+<!-- ========== METHODOLOGY ========== -->
+<section>
+  <div class="wrap">
+    <h2>How I work</h2>
+    <p class="sub">A predictable, three-phase engagement. Every package above runs through this shape; the timeline scales with your stack.</p>
+
+    <div class="pillar">
+      <h3>1 · Stop guessing — get a tracking layer you can defend</h3>
+      <p>Your GA4 / Adobe Analytics / GTM implementation gets audited end-to-end. We close the gaps that are quietly lying to your dashboards before any optimization work begins.</p>
+      <ul>
+        <li>GA4, Adobe Analytics & GTM audit and remediation</li>
+        <li>Server-side tagging and consent (OneTrust / Cookiebot)</li>
+        <li>BigQuery / Snowflake pipelines and modeled tables</li>
+        <li>Looker, Data Studio, Power BI dashboards your team will actually open</li>
+      </ul>
+    </div>
+
+    <div class="pillar">
+      <h3>2 · See your funnel the way your customers actually move through it</h3>
+      <p>A real funnel audit — by segment, device, channel, and landing page — with baselines you can hold every future change against.</p>
+      <ul>
+        <li>Full-funnel flow analysis with revenue impact attached</li>
+        <li>Drop-off identification by segment, device, and traffic source</li>
+        <li>Qualitative layer via Contentsquare / FullStory / Heap</li>
+        <li>Prioritized testing roadmap, scored on revenue per visitor</li>
+      </ul>
+    </div>
+
+    <div class="pillar">
+      <h3>3 · Test to learn. Test to confirm.</h3>
+      <p>An experimentation program that produces durable insight, not just a parade of "winners." Every test is properly powered, QA'd, and Bayesian-analyzed.</p>
+      <ul>
+        <li>Hypothesis design tied to a business decision</li>
+        <li>Implementation in Convert / Optimizely / Adobe Target / Monetate</li>
+        <li>Bayesian analysis with proper sample sizing</li>
+        <li>Post-launch monitoring & honest post-mortems</li>
+      </ul>
+    </div>
+
+    <h3 style="margin-top:48px;font-size:22px">What the first 30 days look like</h3>
+    <p style="color:var(--ink-soft);max-width:780px">
+      Week 1: stakeholder interviews, access provisioning, scope confirmation.
+      Weeks 2–3: tracking & data audit, baseline reporting.
+      Week 4: prioritized roadmap delivered, first experiments scoped.
+      You'll have something useful in your hands before the first invoice clears.
+    </p>
+  </div>
+</section>
+
+<!-- ========== TOOLS ========== -->
+<section>
+  <div class="wrap">
+    <h2>Tools & stack fluency</h2>
+    <p class="sub">Built for the platforms enterprise e-commerce actually runs on.</p>
+    <div class="tool-grid">
+      <div class="tool"><b>Analytics</b>GA4, Adobe Analytics, Heap, Mixpanel</div>
+      <div class="tool"><b>Tag mgmt & consent</b>GTM, Tealium, OneTrust, Cookiebot</div>
+      <div class="tool"><b>Data warehouse</b>BigQuery, Snowflake, dbt</div>
+      <div class="tool"><b>BI</b>Looker, Data Studio, Power BI, Tableau</div>
+      <div class="tool"><b>A/B testing</b>Convert, Optimizely, Adobe Target, Monetate, VWO</div>
+      <div class="tool"><b>Qualitative</b>Contentsquare, FullStory, Mouseflow, Hotjar</div>
+      <div class="tool"><b>CDP / CRM</b>Amperity, Segment, HubSpot, Salesforce</div>
+      <div class="tool"><b>Commerce</b>Shopify Plus, Salesforce Commerce Cloud, BigCommerce</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section id="about">
+  <div class="wrap">
+    <h2>About Corey</h2>
+    <div class="about">
+      <div class="photo" role="img" aria-label="Corey Abramson"></div>
+      <div>
+        <h3>Senior analyst, Bayesian by conviction.</h3>
+        <p>I've spent 10+ years inside e-commerce analytics teams and the agencies that support them — leading GA4 migrations, rebuilding broken testing programs, and translating data into decisions executives actually act on.</p>
+        <p>Previously [former role at Company A] and [former role at Company B]. Speaker at [Conference]. Writer at <a href="https://www.linkedin.com/in/coreyabramson/" target="_blank" rel="noopener">LinkedIn</a> on Bayesian experimentation in retail and DTC.</p>
+        <p>Based in Eugene, Oregon. Working remote with brands across North America and Europe.</p>
+        <div class="callout">
+          <b>About the name.</b> Frequentist and Bayesian are the two major schools of thought in statistics. Most A/B testing tools default to frequentist methods, which is why so many "winning" tests don't hold up. I lean Bayesian. The name is a joke for the one person in the room who gets it; the philosophy is the whole point.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== WRITING & TALKS ========== -->
+<section id="writing">
+  <div class="wrap">
+    <h2>Writing &amp; talks</h2>
+    <p class="sub">A senior analyst's pitch is judgment. Here's mine, in public.</p>
+    <div class="writing">
+      <!-- TODO: Replace placeholders with real article URLs and conference talk links. -->
+      <a class="write-item" href="#" target="_blank" rel="noopener">
+        <div class="kind">Article</div>
+        <h4>Why your A/B test winners disappear after launch (and what Bayesian does about it)</h4>
+        <p>The hidden cost of frequentist defaults in ecommerce testing tools, and a practical migration path.</p>
+        <div class="meta"><span>LinkedIn</span><span>2025</span><span>~12 min</span></div>
+      </a>
+      <a class="write-item" href="#" target="_blank" rel="noopener">
+        <div class="kind">Article</div>
+        <h4>The GA4 migration nobody warned you about: 7 failure modes I see weekly</h4>
+        <p>Server-side tagging, consent mode, and thresholding traps — written for analysts, not vendors.</p>
+        <div class="meta"><span>LinkedIn</span><span>2025</span><span>~9 min</span></div>
+      </a>
+      <a class="write-item" href="#" target="_blank" rel="noopener">
+        <div class="kind">Talk</div>
+        <h4>Revenue per visitor is the only metric that matters (and how teams stop tracking it)</h4>
+        <p>Conference talk on the gap between conversion-rate optimization and revenue optimization.</p>
+        <div class="meta"><span>[Conference]</span><span>2024</span><span>32 min</span></div>
+      </a>
+      <a class="write-item" href="#" target="_blank" rel="noopener">
+        <div class="kind">Podcast</div>
+        <h4>Fractional analytics leadership in the post-cookie era</h4>
+        <p>Conversation on why $50M–$500M brands are unbundling their agency relationships.</p>
+        <div class="meta"><span>[Podcast]</span><span>2024</span><span>48 min</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROCUREMENT ========== -->
+<section>
+  <div class="wrap">
+    <h2>For procurement &amp; legal</h2>
+    <p class="sub">The questions enterprise vendor onboarding always asks, answered up front.</p>
+    <div class="procure">
+      <div class="pi">
+        <h4>Insurance</h4>
+        <p>E&amp;O and general liability in place. Certificates available on request.</p>
+      </div>
+      <div class="pi">
+        <h4>Data security</h4>
+        <p>Least-privilege access, SSO where supported, encrypted credential storage. No PII leaves your tenancy.</p>
+      </div>
+      <div class="pi">
+        <h4>Contracts</h4>
+        <p>Happy to work under your MSA, NDA, and DPA. Standard templates available if you'd prefer mine.</p>
+      </div>
+      <div class="pi">
+        <h4>Compliance posture</h4>
+        <p>GDPR, CCPA, and HIPAA-aware engagements. SOC 2 controls aligned for vendor risk reviews.</p>
+      </div>
+      <div class="pi">
+        <h4>Payment terms</h4>
+        <p>Net-30 standard. Net-60 / quarterly billing accommodated for enterprise procurement cycles.</p>
+      </div>
+      <div class="pi">
+        <h4>Data residency</h4>
+        <p>Work performed in US-based environments by default. EU-only or other regional constraints accommodated.</p>
+      </div>
+      <div class="pi">
+        <h4>References</h4>
+        <p>Three current and former client references available after a mutual NDA is in place.</p>
+      </div>
+      <div class="pi">
+        <h4>Subcontractors</h4>
+        <p>None by default. Any subcontracted work disclosed and approved in writing in advance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section id="faq">
+  <div class="wrap">
+    <h2>Common questions</h2>
+
+    <details>
+      <summary>What size brands do you typically work with?</summary>
+      <p>Most engagements are with e-commerce brands doing $50M–$500M+ in annual DTC revenue, and the agencies that serve them. If you're substantially below that, I can usually point you to someone better suited.</p>
+    </details>
+
+    <details>
+      <summary>What's your pricing model?</summary>
+      <p>Three productized starting points: a fixed-fee Tracking &amp; Data Trust Audit at $15K (4 weeks), Fractional Analytics Lead retainers from $12K/month (3–6 month engagements), and an $45K Testing Program Rescue (8 weeks). Custom scopes are available; mention it on the intro call.</p>
+    </details>
+
+    <details>
+      <summary>Can you collaborate with our internal analytics team and existing agencies?</summary>
+      <p>Yes — most engagements include both. I can plug in as a senior peer to your team or as a white-label analytics lead behind your agency, whichever the situation calls for.</p>
+    </details>
+
+    <details>
+      <summary>Do you work with agencies, or only direct brands?</summary>
+      <p>Both. Agencies often hire me as a fractional analytics lead for their clients, openly or white-labeled. Brands hire me direct as their senior analytics consultant.</p>
+    </details>
+
+    <details>
+      <summary>What if my data is a mess?</summary>
+      <p>That's usually the first thing I fix. Bad tracking, misconfigured events, GA4 thresholding — audited and remediated, typically inside 2–4 weeks, before any optimization work runs.</p>
+    </details>
+
+    <details>
+      <summary>How long does a typical engagement last?</summary>
+      <p>Audits and dashboard builds are usually 2–4 weeks. Ongoing fractional analytics leadership runs 3–6 months and is renewable. Some clients scale back after we've built systems they can run themselves.</p>
+    </details>
+
+    <details>
+      <summary>Will you sign our NDA, MSA, and go through vendor onboarding?</summary>
+      <p>Yes. See the procurement section above for the full posture — insurance, data security, references, and contracts are all in place. I've completed enterprise vendor onboarding many times.</p>
+    </details>
+
+    <details>
+      <summary>Do you ever decline engagements?</summary>
+      <p>Yes. If your real bottleneck isn't analytics — if it's product, traffic quality, or organizational alignment — I'll say so on the first call rather than take the engagement. The "Not a fit" section near the top is a real filter.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section id="contact">
+  <div class="wrap">
+    <h2>Ready to dig in?</h2>
+    <p class="sub">Tell me about your stack and what's frustrating you. I read every message myself.</p>
+    <div class="contact-grid">
+      <form action="https://frequentlybayesian.net/thankyou.html" method="POST">
+        <div class="row">
+          <div>
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" required>
+          </div>
+          <div>
+            <label for="email">Work email</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" placeholder="www.yourbrand.com" required>
+          </div>
+          <div>
+            <label for="revenue">Annual e-commerce revenue</label>
+            <select id="revenue" name="revenue" required>
+              <option value="">Select…</option>
+              <option>Under $10M</option>
+              <option>$10M–$50M</option>
+              <option>$50M–$100M</option>
+              <option>$100M–$500M</option>
+              <option>$500M+</option>
+              <option>Agency / consultancy</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="problem">What's broken right now?</label>
+        <textarea id="problem" name="problem" placeholder="A few examples: 'Tests keep winning then disappearing post-launch.' 'GA4 numbers don't match Shopify and finance has stopped trusting the dashboards.' 'Our agency runs the program but we can't tell what we've actually learned in the last year.'" required></textarea>
+
+        <label for="stack">Your current stack (optional)</label>
+        <input id="stack" name="stack" type="text" placeholder="e.g. GA4 + Optimizely + Shopify Plus + Snowflake">
+
+        <label for="timeline">When do you want to start?</label>
+        <select id="timeline" name="timeline">
+          <option>This month</option>
+          <option>Next quarter</option>
+          <option>Just exploring</option>
+        </select>
+
+        <div style="margin-top:22px">
+          <button type="submit" class="btn">Send it over</button>
+          <span style="font-size:13px;color:var(--muted);margin-left:14px">Typical response within one business day.</span>
+        </div>
+      </form>
+
+      <aside class="booking">
+        <h4>Prefer to skip the form?</h4>
+        <p>Grab a 30-minute slot directly. The intro call is structured: 5 minutes on your situation, 15 on diagnostic questions, 10 on whether and how I can help.</p>
+        <a href="https://cal.com/coreyabramson/intro" class="btn" style="display:block;text-align:center" target="_blank" rel="noopener">Book a 30-minute intro</a>
+        <p style="margin-top:18px;font-size:13px">Or email directly:<br><a href="mailto:corey@frequentlybayesian.net">corey@frequentlybayesian.net</a></p>
+        <p style="margin-top:14px;font-size:13px">PGP / signed-NDA channel available on request for sensitive engagements.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ========== NEWSLETTER ========== -->
+<section style="border-top:0;padding-top:0">
+  <div class="wrap">
+    <div class="newsletter">
+      <div>
+        <h3>Frequently Bayesian, the newsletter</h3>
+        <p>Twice a month. One essay on experimentation rigor, one teardown of an analytics setup gone wrong. No pitches. Read by analytics leads at the brands above.</p>
+      </div>
+      <form action="https://frequentlybayesian.net/subscribe" method="POST">
+        <input type="email" name="email" placeholder="Work email" required aria-label="Email address">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h5>Frequently Bayesian</h5>
+        <p class="brand-blurb">Fractional analytics &amp; CRO leadership for $50M–$500M+ e-commerce brands. Senior judgment, Bayesian rigor, no 12-month retainer.</p>
+      </div>
+      <div>
+        <h5>Site</h5>
+        <ul>
+          <li><a href="#results">Results</a></li>
+          <li><a href="#services">Engagements</a></li>
+          <li><a href="#writing">Writing</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Connect</h5>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/coreyabramson/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:corey@frequentlybayesian.net">Email</a></li>
+          <li><a href="https://cal.com/coreyabramson/intro" target="_blank" rel="noopener">Book a call</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="/privacy">Privacy</a></li>
+          <li><a href="/terms">Terms</a></li>
+          <li><a href="/security">Security posture</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <div>© <span id="year"></span> Corey Abramson. Eugene, Oregon.</div>
+      <div>Built carefully. Tested even more carefully.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

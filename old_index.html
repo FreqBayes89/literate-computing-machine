@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corey Abramson | Fractional CRO, Analytics & Marketing Strategist</title>
+    <meta name="description" content="Fractional CRO, analytics, and marketing strategist with 10+ years helping businesses fix funnels, trust their data, and run experiments that actually work. Based in Eugene, OR. Remote-friendly.">
+    <meta name="author" content="Corey Abramson">
+    <meta name="keywords" content="Corey Abramson, fractional analyst, CRO consultant, GA4 consultant, Bayesian testing, marketing strategist, analytics consulting, Eugene Oregon, Frequently Bayesian">
+    <link rel="canonical" href="https://frequentlybayesian.net/">
+
+    <!-- Geo -->
+    <meta name="geo.placename" content="Eugene, Oregon">
+    <meta name="geo.region" content="US-OR">
+    <meta name="ICBM" content="44.0582,-123.0867">
+
+    <!-- Open Graph (LinkedIn, Slack, iMessage previews) -->
+    <meta property="og:title" content="Corey Abramson | Fractional CRO, Analytics & Marketing Strategist">
+    <meta property="og:description" content="Fractional CRO, analytics, and marketing strategist with 10+ years helping businesses fix funnels, trust their data, and run experiments that actually work.">
+    <meta property="og:url" content="https://frequentlybayesian.net/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Frequently Bayesian">
+    <meta property="og:image" content="https://frequentlybayesian.net/favicon-512.png">
+
+    <!-- Twitter/X Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Corey Abramson | Fractional CRO, Analytics & Marketing Strategist">
+    <meta name="twitter:description" content="Fractional CRO, analytics, and marketing strategist with 10+ years helping businesses fix funnels, trust their data, and run experiments that actually work.">
+    <meta name="twitter:image" content="https://frequentlybayesian.net/favicon-512.png">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+    <link rel="icon" type="image/png" sizes="128x128" href="favicon-128.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png">
+    <link rel="apple-touch-icon" href="favicon-512.png">
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Frequently Bayesian Consultancy",
+      "description": "Fractional CRO, analytics, and marketing strategist helping businesses fix funnels, trust their data, and run experiments that actually work.",
+      "url": "https://frequentlybayesian.net",
+      "telephone": "+1-215-498-7501",
+      "email": "corey@frequentlybayesian.net",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Eugene",
+        "addressRegion": "OR",
+        "postalCode": "97401",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "44.0582",
+        "longitude": "-123.0867"
+      },
+      "areaServed": ["US", "North America"],
+      "serviceType": ["CRO Consulting", "Analytics Consulting", "GA4 Implementation", "A/B Testing", "Funnel Audits", "Data Visualization", "Marketing Strategy"],
+      "sameAs": ["https://www.linkedin.com/in/coreyabramson/"],
+      "founder": {
+        "@type": "Person",
+        "name": "Corey Abramson",
+        "jobTitle": "Fractional CRO, Analytics & Marketing Strategist",
+        "url": "https://www.linkedin.com/in/coreyabramson/",
+        "sameAs": ["https://www.linkedin.com/in/coreyabramson/"]
+      }
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --ink: #0e3a48;
+            --rust: #c8553d;
+            --cream: #faf7f0;
+            --bg: #faf7f0;
+            --text-dark: #0e3a48;
+            --text-light: #6b5d52;
+            --accent: #c8553d;
+            --accent-light: #f0e6df;
+            --border: #e8dcd0;
+            --code-bg: #f0ebe4;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+            background: var(--bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        /* Sticky Header */
+        .sticky-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: var(--bg);
+            border-bottom: 1px solid var(--border);
+            padding: 1rem 0;
+            z-index: 1000;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .sticky-header-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .sticky-header-home {
+            display: flex;
+            align-items: center;
+            border: none;
+            text-decoration: none;
+        }
+
+        .sticky-header-home:hover {
+            background: none;
+            padding: 0;
+        }
+
+        .sticky-header-logo {
+            width: 40px;
+            height: 40px;
+            display: block;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            position: absolute;
+        }
+
+        .header-wordmark-nav {
+            height: 52px;
+            width: auto;
+            max-width: 380px;
+            opacity: 1;
+            transition: opacity 0.3s ease;
+        }
+
+        .sticky-header.scrolled .sticky-header-logo {
+            opacity: 1;
+            position: relative;
+        }
+
+        .sticky-header.scrolled .header-wordmark-nav {
+            opacity: 0;
+            position: absolute;
+            pointer-events: none;
+        }
+
+        .sticky-header-cta {
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 0.6rem 1.5rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: all 0.2s;
+            border-radius: 2px;
+        }
+
+        .sticky-header-cta:hover {
+            background: #a83218;
+            transform: translateY(-2px);
+        }
+
+        .sticky-header-right {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        /* Mobile sticky header */
+        @media (max-width: 640px) {
+            .header-wordmark-nav {
+                display: none;
+            }
+
+            .sticky-header-logo {
+                opacity: 1 !important;
+                position: relative !important;
+                width: 36px;
+                height: 36px;
+            }
+
+            .sticky-header.scrolled .header-wordmark-nav {
+                display: none;
+            }
+
+            .phone-icon {
+                display: none;
+            }
+
+            .sticky-header-right {
+                gap: 1rem;
+            }
+
+            .sticky-header-cta {
+                padding: 0.5rem 1rem;
+                font-size: 0.8rem;
+                letter-spacing: 0.03em;
+            }
+
+            .sticky-header-content {
+                padding: 0 1rem;
+            }
+        }
+
+        .phone-icon {
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+            transition: color 0.2s;
+            border: none;
+        }
+
+        .phone-icon:hover {
+            color: var(--accent);
+            background: none;
+            padding: 0;
+        }
+
+        .linkedin-icon {
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+            transition: color 0.2s;
+        }
+
+        .linkedin-icon:hover {
+            color: var(--accent);
+        }
+
+        .linkedin-icon svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        /* Add top margin to body to account for sticky header */
+        body {
+            padding-top: 60px;
+        }
+
+        /* Typography */
+        h1 {
+            font-family: Georgia, Garamond, serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-family: Georgia, Garamond, serif;
+            font-size: 2rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.01em;
+        }
+
+        h3 {
+            font-family: Georgia, Garamond, serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+            font-size: 1.0625rem;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px solid var(--accent);
+            transition: all 0.2s;
+        }
+
+        a:hover {
+            background: var(--accent-light);
+            padding: 0 0.2rem;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        header {
+            padding: 3rem 0 2rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .header-name {
+            font-family: Georgia, Garamond, serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--ink);
+            margin-bottom: 0.4rem;
+            letter-spacing: -0.01em;
+        }
+
+        .header-title {
+            font-size: 1rem;
+            font-weight: 400;
+            color: var(--text-light);
+            letter-spacing: 0.02em;
+        }
+
+        main {
+            padding: 4rem 0;
+        }
+
+        section {
+            margin-bottom: 5rem;
+        }
+
+        /* Hero */
+        .hero {
+            margin-bottom: 6rem;
+        }
+
+        .hero h1 {
+            margin-bottom: 2rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: var(--text-light);
+            margin-bottom: 2.5rem;
+            line-height: 1.5;
+        }
+
+        /* Hero CTA */
+        .hero-cta {
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 1rem 2.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: all 0.2s;
+            margin-bottom: 1rem;
+            border-radius: 2px;
+        }
+
+        .hero-cta:hover {
+            background: #a83218;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(200, 85, 61, 0.25);
+        }
+
+        /* Stats grid */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+            padding: 2rem;
+            background: var(--code-bg);
+            border: 1px solid var(--border);
+        }
+
+        .stat {
+            border-left: 3px solid var(--accent);
+            padding-left: 1.5rem;
+        }
+
+        .stat-value {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.875rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* Services */
+        .services {
+            display: grid;
+            gap: 3rem;
+        }
+
+        .service {
+            padding: 2.5rem;
+            border: 1px solid var(--border);
+            background: white;
+            transition: all 0.3s;
+        }
+
+        .service:hover {
+            border-color: var(--accent);
+            box-shadow: 0 10px 30px rgba(220, 38, 38, 0.08);
+        }
+
+        .service-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        .service h3 {
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        .service p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-bullets {
+            list-style: none;
+            padding: 0;
+        }
+
+        .service-bullets li {
+            padding-left: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-light);
+            position: relative;
+            font-size: 0.95rem;
+        }
+
+        .service-bullets li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        /* Why Section */
+        .why-section {
+            background: white;
+            padding: 3rem;
+            border: 1px solid var(--border);
+            margin-bottom: 4rem;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .why-point {
+            padding: 1.5rem;
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--accent);
+            background: var(--bg);
+            transition: box-shadow 0.2s;
+        }
+
+        .why-point:hover {
+            box-shadow: 0 4px 16px rgba(200, 85, 61, 0.08);
+        }
+
+        .why-number {
+            display: block;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent);
+            font-family: Georgia, Garamond, serif;
+            margin-bottom: 0.5rem;
+            line-height: 1;
+        }
+
+        .why-point h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--text-dark);
+            font-family: Georgia, Garamond, serif;
+        }
+
+        .why-point p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin: 0;
+        }
+
+        /* Form section */
+        .contact-section {
+            background: var(--text-dark);
+            color: white;
+            padding: 4rem;
+            margin: -2rem 0 0 0;
+        }
+
+        .contact-section h2 {
+            color: white;
+            margin-bottom: 2rem;
+        }
+
+        .contact-intro {
+            color: #d1d5db;
+            margin-bottom: 2.5rem;
+            font-size: 1.0625rem;
+        }
+
+        form {
+            display: grid;
+            gap: 1.5rem;
+            max-width: 600px;
+        }
+
+        .form-group {
+            display: grid;
+            gap: 0.5rem;
+        }
+
+        label {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #e5e7eb;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        input,
+        textarea {
+            padding: 1rem;
+            border: 1px solid #4b5563;
+            background: #1f2937;
+            color: white;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color 0.2s;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+            background: #111827;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        input::placeholder,
+        textarea::placeholder {
+            color: #9ca3af;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        button {
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: all 0.3s;
+            grid-column: 1 / -1;
+        }
+
+        button:hover {
+            background: #b91c1c;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(220, 38, 38, 0.2);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            margin-bottom: 4rem;
+        }
+
+        .faq-container {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .faq-item {
+            border: 1px solid var(--border);
+            background: white;
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 1.5rem;
+            background: white;
+            border: none;
+            border-left: 4px solid var(--border);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            transition: all 0.2s;
+            font-family: Georgia, Garamond, serif;
+            text-align: left;
+        }
+
+        .faq-question:hover {
+            border-left-color: var(--accent);
+            background: var(--accent-light);
+        }
+
+        .faq-question.active {
+            border-left-color: var(--accent);
+            background: var(--accent-light);
+        }
+
+        .faq-icon {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent);
+            transition: transform 0.3s;
+        }
+
+        .faq-question.active .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            background: #fafafa;
+            transition: max-height 0.3s ease-out;
+        }
+
+        .faq-answer.active {
+            transition: max-height 0.3s ease-in;
+        }
+
+        .faq-answer p {
+            padding: 1.5rem;
+            color: var(--text-light);
+            margin: 0;
+        }
+            border-top: 1px solid var(--border);
+            padding: 3rem 0;
+            color: var(--text-light);
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .social-links {
+            margin-top: 1.5rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+
+        .social-links a {
+            border: none;
+            color: var(--text-light);
+            transition: color 0.2s;
+        }
+
+        .social-links a:hover {
+            color: var(--accent);
+            background: none;
+            padding: 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 640px) {
+            h1 {
+                font-size: 2.25rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .container {
+                padding: 0 1.5rem;
+            }
+
+            header {
+                padding: 2rem 0 1.5rem 0;
+            }
+
+            main {
+                padding: 2rem 0;
+            }
+
+            section {
+                margin-bottom: 3rem;
+            }
+
+            .contact-section {
+                padding: 2.5rem 1.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.125rem;
+            }
+
+            /* Why grid: force single column */
+            .why-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .why-section {
+                padding: 2rem 1.5rem;
+            }
+
+            /* Service cards: reduce padding */
+            .service {
+                padding: 1.5rem;
+            }
+
+            /* Hero CTA: full width */
+            .hero-cta {
+                width: 100%;
+                text-align: center;
+            }
+
+            /* Header name: smaller on mobile */
+            .header-name {
+                font-size: 1.5rem;
+            }
+
+            .header-title {
+                font-size: 0.9rem;
+            }
+
+            /* FAQ: tighter padding */
+            .faq-question {
+                padding: 1rem;
+                font-size: 0.95rem;
+                text-transform: none;
+                text-align: left;
+            }
+
+            .faq-answer p {
+                padding: 1rem;
+            }
+
+            /* Footer */
+            .social-links {
+                flex-wrap: wrap;
+                gap: 1rem;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .service {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+
+        .service:nth-child(1) { animation-delay: 0s; }
+        .service:nth-child(2) { animation-delay: 0.1s; }
+        .service:nth-child(3) { animation-delay: 0.2s; }
+
+    </style>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YMWMZM3C5L"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-YMWMZM3C5L');
+    </script>
+</head>
+<body>
+    <nav class="sticky-header">
+        <div class="sticky-header-content">
+            <a href="#" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;" class="sticky-header-home" title="Back to top">
+                <!-- Wordmark: visible at top -->
+                <svg class="header-wordmark-nav" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 120" role="img" aria-label="Frequently Bayesian">
+                    <title>Frequently Bayesian</title>
+                    <g transform="translate(300, 75)">
+                        <text x="-32" y="0" text-anchor="end" font-family="Georgia, Garamond, serif" font-size="36" font-weight="500" fill="var(--ink)">frequently</text>
+                        <line x1="-26" y1="0" x2="26" y2="0" stroke="var(--ink)" stroke-width="1.2" stroke-linecap="round"/>
+                        <path d="M -24,0 C -16,0 -12,-2 -8,-12 C -4,-22 -2,-28 0,-28 C 2,-28 4,-22 8,-12 C 12,-2 16,0 24,0 Z" fill="var(--rust)"/>
+                        <text x="32" y="0" text-anchor="start" font-family="Georgia, Garamond, serif" font-size="36" font-weight="500" fill="var(--ink)">bayesian</text>
+                    </g>
+                </svg>
+                <!-- Monogram: visible on scroll -->
+                <svg class="sticky-header-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Frequently Bayesian">
+                    <title>Frequently Bayesian Monogram</title>
+                    <circle cx="100" cy="100" r="92" fill="var(--ink)"/>
+                    <g transform="translate(100, 116)">
+                        <text x="-28" y="0" text-anchor="middle" font-family="Inter, 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system" font-size="46" font-weight="500" fill="var(--cream)">f</text>
+                        <g transform="translate(0, -3)">
+                            <line x1="-19" y1="0" x2="19" y2="0" stroke="var(--cream)" stroke-width="1" stroke-linecap="round"/>
+                            <path d="M -18,0 C -12,0 -9,-1 -6,-9 C -3,-18 -1,-24 0,-24 C 1,-24 3,-18 6,-9 C 9,-1 12,0 18,0 Z" fill="var(--rust)"/>
+                        </g>
+                        <text x="28" y="0" text-anchor="middle" font-family="Inter, 'Helvetica Neue', 'Segoe UI', system-ui, -apple-system" font-size="46" font-weight="500" fill="var(--cream)">b</text>
+                    </g>
+                </svg>
+            </a>
+            <div class="sticky-header-right">
+                <a href="tel:2154987501" class="phone-icon" title="Call Corey">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/coreyabramson/" target="_blank" class="linkedin-icon" title="LinkedIn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.469v6.766z"/>
+                    </svg>
+                </a>
+                <button class="sticky-header-cta" onclick="document.getElementById('contact-form').scrollIntoView({ behavior: 'smooth' })">Get Started</button>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <div class="container">
+            <p class="header-name">Corey Abramson</p>
+            <p class="header-title">Fractional CRO, Analytics & Marketing Strategist</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <!-- Hero -->
+            <section class="hero">
+                <h1>Let's Fix Your Funnel.</h1>
+                <p class="hero-subtitle">
+                  Senior analytics consultant for ecommerce brands and the agencies that serve them. I find where your funnel's broken, fix the tracking that's quietly lying to you, and run experiments that hold up after the dashboard celebrates.
+</p>
+                <button class="hero-cta" onclick="document.getElementById('contact-form').scrollIntoView({ behavior: 'smooth' })">Get Started</button>
+            </section>
+
+            <!-- Stats -->
+            <section class="stats">
+                <div class="stat">
+                    <div class="stat-value">10+</div>
+                    <div class="stat-label">Years in Analytics & CRO</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">$100M+</div>
+                    <div class="stat-label">In Revenue Influenced</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">0</div>
+                    <div class="stat-label">Vanity Metrics</div>
+                </div>
+            </section>
+
+            <!-- Services -->
+            <section>
+                <h2>How I Work</h2>
+                <div class="services">
+                    <div class="service">
+                        <div class="service-icon">📊</div>
+                        <h3>Start with a Strong Data Foundation</h3>
+                        <p>
+                            You'll make decisions on data you can actually trust. I'll go over your exact goals, and ensure your website is cleanly capturing what's actually important and in a level of detail you'll actually be able to leverage.
+                        </p>
+                        <ul class="service-bullets">
+                            <li>Google Analytics and Google Tag Manager audit and implementation</li>
+                            <li>Custom dashboards in tools like Looker / Data Studio</li>
+                            <li>BigQuery pipeline setup and automation</li>
+                            <li>Data quality validation</li>
+                        </ul>
+                    </div>
+
+                    <div class="service">
+                        <div class="service-icon">🔍</div>
+                        <h3>Get a Real Picture of Your Funnel</h3>
+                        <p>
+                            You can't fix what you can't see. A real funnel audit goes beyond surface metrics – mapping exactly when and where users drop off, across segments, channels, devices, and landing pages. With clear baselines established, you'll understand not just where you're losing people, but why, and what to prioritize next.
+                        </p>
+                        <ul class="service-bullets">
+                            <li>Full funnel flow analysis across key segments and channels</li>
+                            <li>Drop-off identification by device, landing page, and traffic source</li>
+                            <li>Baseline establishment for ongoing performance measurement</li>
+                            <li>Prioritized testing roadmap tied to revenue impact</li>
+                        </ul>
+                    </div>
+
+                    <div class="service">
+                        <div class="service-icon">🔬</div>
+                        <h3>Test to Learn. Test to Confirm.</h3>
+                        <p>
+                            Good experimentation isn't just about declaring winners. We'll build a testing program that generates real insight - understanding why something works, then confirming it holds up. Every experiment is designed with proper sample sizing, Bayesian analysis, and full QA so your results mean something.
+                        </p>
+                        <ul class="service-bullets">
+                            <li>Clear, data-driven problem statements, hypothesis design and prioritization</li>
+                            <li>Implementation with proper QA</li>
+                            <li>Bayesian statistical analysis</li>
+                            <li>Results documentation</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Why me -->
+            <section class="why-section">
+                <h2>What You Get</h2>
+                <div class="why-grid">
+                    <div class="why-point">
+                        <span class="why-number">01</span>
+                        <h4>Funnel Clarity</h4>
+                        <p>You'll know exactly where your funnel is leaking, how much it's costing you, and what to fix first.</p>
+                    </div>
+                    <div class="why-point">
+                        <span class="why-number">02</span>
+                        <h4>Data You Can Trust</h4>
+                        <p>Before a single test runs, your GA4 and dashboards get audited and cleaned. No more second-guessing your numbers.</p>
+                    </div>
+                    <div class="why-point">
+                        <span class="why-number">03</span>
+                        <h4>Tests That Hold Up</h4>
+                        <p>Using Bayesian methods, every experiment is designed to produce results that stick in the real world – not just look good in a dashboard.</p>
+                    </div>
+                    <div class="why-point">
+                        <span class="why-number">04</span>
+                        <h4>Revenue-First Thinking</h4>
+                        <p>Conversion rate up but AOV down? That's not a win. Every recommendation is graded on revenue per visitor. Your margins are part of the equation.</p>
+                    </div>
+                    <div class="why-point">
+                        <span class="why-number">05</span>
+                        <h4>Senior Access</h4>
+                        <p>Direct access to a senior analyst. No account manager, no juniors. Strategic direction and hands-on execution from one person.</p>
+                    </div>
+                    <div class="why-point">
+                        <span class="why-number">06</span>
+                        <h4>Work That Sticks</h4>
+                        <p>Dashboards you'll actually check. Tests your team can run independently. Documentation that doesn't collect dust. The work outlasts the engagement.</p>
+                    </div>
+                </div>
+            </section>
+            <!-- FAQ -->
+            <section class="faq-section">
+                <h2>Common Questions</h2>
+                
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFAQ(this)">
+                            <span>Do you work with agencies or just direct clients?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Both. Agencies often hire me as a fractional analytics lead for their clients (white-label or openly). Direct ecommerce brands also hire me as their analytics consultant. I'm flexible on how we structure it. White-label work, retainers, project-based-all are on the table.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFAQ(this)">
+                            <span>What if my data is a mess? Can you fix it?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes. That's often the first thing I do. Bad tracking, misconfigured events, data thresholding in GA4-I audit it, find the breaks, and fix them. Then we build dashboards and run tests on clean data. This usually takes 2-4 weeks depending on complexity. It's worth doing before optimization work because you can't trust decisions on bad data.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFAQ(this)">
+                            <span>What tools do you work with?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Analytics and data: GA4, Google Tag Manager, BigQuery, Snowflake, Looker Studio / Data Studio, and Power BI. A/B testing: Convert, Optimizely, Monetate, and similar platforms. CDPs and CRMs: Amperity, HubSpot, and Salesforce. CMS and ecommerce platforms: WordPress, Shopify, Squarespace, and similar. I'm also hands-on enough in HTML, CSS, and JavaScript to get things done on the implementation side without needing to hand everything off to a developer.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFAQ(this)">
+                            <span>What results should I expect?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>That depends on where you're starting from, which is exactly why establishing baselines matters before anything else. You can't measure improvement without a clear picture of current performance across your key segments, channels, and flows. Once we know what "normal" looks like, we can identify what's actually underperforming, prioritize the biggest opportunities, and measure the impact of every change we make. Results follow from that foundation-not the other way around.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFAQ(this)">
+                            <span>How long does a typical engagement last?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>It varies. An audit or single dashboard build might be 2-4 weeks. An ongoing optimization program where I work as your fractional analytics lead is typically 3-6 months, renewable. Some clients scale back after we've built systems they can run themselves. I'm flexible on structure-project-based, retainer, or hourly all work depending on what you need.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFAQ(this)">
+                            <span>I'm not an ecommerce company. Can you still help?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Most likely. If you've got a website that generates data and can track how often things happen that you care about, I can help. I've worked with companies and clients large and small-from international retail ecommerce and national healthcare to tech SaaS startups, all the way down to helping mom and pop bakeries. The tools and rigor are the same. The metrics just change.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFAQ(this)">
+                            <span>Where are you based? Do you work remote?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>I'm based in Eugene, Oregon. I work remote for most clients (anywhere in North America and beyond). Local clients in Oregon can meet in person if useful. The work doesn't require proximity-Slack, email, Zoom, and Google Meet work fine.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFAQ(this)">
+                            <span>Alright, I'll bite-what's with the name "Frequently Bayesian" anyway?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>It's a pun. Frequentist and Bayesian are the two major schools of thought in statistics, and they disagree pretty fundamentally on how to interpret data and uncertainty. Most A/B testing tools are built on frequentist methods – which is why so many "winning" tests don't hold up in the real world. I lean Bayesian, which means I'm more interested in updating my understanding based on evidence than in declaring a winner at an arbitrary confidence threshold.</p>
+                            <p>The name is a joke for the one person in the room who gets it-but the philosophy behind it is the whole point. Better questions lead to better answers. Better answers lead to better decisions. That's what this is all about.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Contact -->
+        <section class="contact-section" id="contact-form">
+            <div class="container">
+                <h2>Ready to dig in? Let's do this.</h2>
+                <p class="contact-intro">
+                    Let's talk shop. Give me the lay of the land – your setup, your frustrations, your goals – and we'll figure out what we can do together.
+                </p>
+
+                <form id="contactForm" action="https://formspree.io/f/mdabdwre" method="POST">
+                    <input type="hidden" name="_next" value="https://frequentlybayesian.net/thankyou.html">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="company">Website / Organization</label>
+                        <input type="text" id="company" name="company" placeholder="www.example.jawn">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">What's Your Main Challenge?</label>
+                        <textarea id="message" name="message" placeholder="Leaky funnel? Bad data? Want to start testing? Be specific." required></textarea>
+                    </div>
+
+                    <button type="submit">Send It Over</button>
+                </form>
+
+                <p style="margin-top: 2rem; color: #9ca3af; font-size: 0.9rem;">
+                    <strong style="color: #e5e7eb;">Just want to talk to a human?</strong><br><br>
+                    Email: <a href="mailto:corey@frequentlybayesian.net" style="border: none; color: var(--accent);">corey@frequentlybayesian.net</a><br>
+                    Telephone: <a href="tel:2154987501" style="border: none; color: var(--accent);">215 498 7501</a><br>
+                    Pony Express: Eugene, OR. Response time: significantly longer than other methods.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Frequently Bayesian Consultancy. Fractional analytics consultant based in Eugene, Oregon. Serving ecommerce leaders nationwide.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Formspree handles form submission automatically via method="POST"
+
+        // FAQ Accordion Toggle
+        function toggleFAQ(button) {
+            button.classList.toggle('active');
+            const answer = button.nextElementSibling;
+            if (answer.classList.contains('active')) {
+                answer.style.maxHeight = null;
+                answer.classList.remove('active');
+            } else {
+                answer.classList.add('active');
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+
+                // GA4: track FAQ open with question text
+                const question = button.querySelector('span:first-child').textContent.trim();
+                gtag('event', 'faq_open', {
+                    question: question
+                });
+            }
+        }
+
+        // Sticky header: wordmark at top, monogram on scroll
+        const header = document.querySelector('.sticky-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // GA4: CTA button clicks with location
+        document.querySelectorAll('.sticky-header-cta, .hero-cta').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const location = btn.classList.contains('sticky-header-cta') ? 'header' : 'hero';
+                gtag('event', 'cta_click', {
+                    location: location
+                });
+            });
+        });
+
+        // GA4: phone click
+        document.querySelector('.phone-icon').addEventListener('click', () => {
+            gtag('event', 'phone_click');
+        });
+
+        // GA4: form submission
+        document.getElementById('contactForm').addEventListener('submit', () => {
+            gtag('event', 'form_submit', {
+                form_name: 'contact'
+            });
+        });
+    </script>
+</body>
+</html>
